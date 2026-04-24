@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Service: sms-worker
 # Owner: team-messaging
-FROM amazoncorretto:21.0.4-alpine3.20
+FROM amazoncorretto:21-alpine
 LABEL org.opencontainers.image.title="sms-worker-dev"
 ENV JAVA_TOOL_OPTIONS="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
 ENV SPRING_PROFILES_ACTIVE=local
